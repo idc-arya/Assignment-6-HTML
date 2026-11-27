@@ -1,0 +1,116 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+h2 {
+  text-align: center;
+  color: #2c3e50;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+h3 {
+  color: #34495e;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+form input {
+  flex: 1;
+  min-width: 140px;
+}
+
+.search-bar {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+button {
+  padding: 8px 15px;
+  background-color: #2980b9;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1f618d;
+}
+
+.btn-delete {
+  background-color: #c0392b;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.btn-delete:hover {
+  background-color: #962d22;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background-color: #eaeded;
+  color: #2c3e50;
+}
+
+tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.status-msg {
+  min-height: 20px;
+  font-weight: bold;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.success-msg {
+  color: #27ae60;
+}
+
+.error-msg {
+  color: #c0392b;
+}
